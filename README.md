@@ -58,6 +58,12 @@
 - **دبي**: [الصفحة الرئيسية لمكافحة الآفات](https://maribsanitation.wordpress.com/pest-control-dubai/) · [دليل الأحياء والمناطق](https://maribsanitation.wordpress.com/pest-control-dubai-areas/) · [مستودع الإمارة](https://github.com/marabelmadennhsanitation/dubai-services)
 - **رأس الخيمة**: [الصفحة الرئيسية لمكافحة الآفات](https://maribsanitation.wordpress.com/pest-control-ras-al-khaimah/) · [دليل الأحياء والمناطق](https://maribsanitation.wordpress.com/pest-control-ras-al-khaimah-areas/) · [مستودع الإمارة](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services)
 
+## مقالات محلية جديدة — الشارقة ودبي ورأس الخيمة
+
+- [مكافحة الحمام والطيور في الشارقة: اختيار وسيلة الإبعاد المناسبة](sharjah-pigeon-bird-deterrence.md)
+- [مكافحة النمل الأبيض في دبي: قائمة الفحص قبل المعالجة](dubai-termite-inspection-guide.md)
+- [مكافحة الصراصير في رأس الخيمة: متابعة تكرار ظهورها في المطبخ](ras-al-khaimah-cockroach-kitchen-guide.md)
+
 ## مقالات دعم ونصائح قبل المعاينة
 
 - [قائمة فحص الصراصير في المطابخ](https://maribsanitation.wordpress.com/2026/11/28/cockroach-inspection-kitchen-checklist/)
