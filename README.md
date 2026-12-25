@@ -98,3 +98,29 @@ Pest inspection, cockroach and ant control, termite inspections, rodent signs, b
 ## تابع مأرب المدينة
 
 [الموقع الرسمي](https://maribsanitation.wordpress.com/) · [جرافتار](https://maribalmadinah.link/) · [Instagram](https://www.instagram.com/maraibalmadina/) · [Facebook](https://www.facebook.com/maraibalmadina) · [Threads](https://www.threads.com/@maraibalmadina) · [YouTube](https://www.youtube.com/@marabalmadenh) · [TikTok](https://www.tiktok.com/@marab_elmadennh_ph) · [X](https://x.com/maribsanitation) · [Pinterest](https://www.pinterest.com/marabelmadennhp/) · [LinkedIn](https://www.linkedin.com/in/marab-elmadennh-5866ba358)
+
+
+## سجل الوقاية والمتابعة للمنشآت والمنازل | Pest monitoring checklist
+
+الوقاية المتكاملة تبدأ بالملاحظة وتحديد سبب جذب الآفة، وليس اختيار المبيد من الصورة فقط. استخدم هذا السجل لتجهيز المعاينة ومراجعة النتائج في الشارقة ودبي ورأس الخيمة.
+
+| نوع العقار | ما يُراجع بانتظام | دليل عملي |
+|---|---|---|
+| المطابخ والمطاعم | التسربات، تخزين الغذاء، نظافة المصارف، تواريخ ومواقع ظهور الآفة | [قائمة فحص الصراصير](https://maribsanitation.wordpress.com/2026/11/28/cockroach-inspection-kitchen-checklist/) |
+| الشقق والفلل | الفتحات حول الأبواب، الرطوبة، التغيرات بعد الصيانة أو الانتقال | [فحص نقاط دخول النمل](https://maribsanitation.wordpress.com/2026/11/28/ant-trail-kitchen-entry-inspection-guide/) |
+| الفنادق والشقق المفروشة | ملاحظات المرتبة والأثاث، وشكاوى الغرف دون تسجيل أسماء النزلاء هنا | [فحص علامات بق الفراش](https://maribsanitation.wordpress.com/2026/11/28/bed-bug-mattress-furniture-inspection-guide/) |
+| المخازن والمستودعات | آثار القضم ومصادر الغذاء وممرات الدخول الآمنة للفحص دون لمس الآثار | [علامات القوارض](https://maribsanitation.wordpress.com/2026/11/28/rodent-signs-home-inspection/) |
+| الحدائق والأماكن الخارجية | تجمعات المياه ومصادر الجذب ومواضع دخول الحشرات | [فحص البعوض والذباب](https://maribsanitation.wordpress.com/2026/11/28/mosquito-fly-home-inspection-checklist/) |
+| الأعمال الخشبية | توثيق الأجنحة أو الأنفاق الطينية دون إزالة الخشب أو الرش العشوائي | [فحص النمل الأبيض](https://maribsanitation.wordpress.com/2026/12/17/termite-inspection-checklist-ras-al-khaimah/) |
+
+### متابعة آمنة بعد المعاينة
+
+- اطلب من مقدم الخدمة تحديد الآفة ونطاق العمل والتعليمات المناسبة للأطفال والحيوانات الأليفة ومناطق إعداد الطعام.
+- وثّق السبب المحتمل، العمل المتفق عليه، تعليمات العودة إلى المكان والموعد المقترح للمتابعة، وتحقق من الترخيص المحلي للخدمة قبل التنفيذ.
+- راقب ظهور علامات جديدة بعد الزيارة؛ ولا تخلط المبيدات أو تستخدمها في موضع غير مصرح به على الملصق.
+
+**اختر دليل الإمارة:** [الشارقة](https://github.com/marabelmadennhsanitation/sharjah-services#%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%AD%D8%B3%D8%A8-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D9%82%D8%A9--find-the-right-guide) · [دبي](https://github.com/marabelmadennhsanitation/dubai-services#%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%AD%D8%B3%D8%A8-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A--find-the-right-guide) · [رأس الخيمة](https://github.com/marabelmadennhsanitation/ras-al-khaimah-services#%D8%A7%D8%A8%D8%AF%D8%A3-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%AA%D9%88%D8%A7%D8%AC%D9%87%D9%83--find-the-right-guide).
+
+**English:** Record pest signs and their location, moisture or food sources, recent building changes and any restrictions involving children, pets or food-preparation areas. Confirm the inspection scope and local licensing, and follow written instructions for any treatment and follow-up. [English pest control guide](https://maribsanitation.wordpress.com/en/pest-control-services/) · [Contact](https://maribsanitation.wordpress.com/en/contact/).
+
+[دليل مأرب المدينة الرسمي](https://github.com/marabelmadennhsanitation) · [الحسابات الرسمية](https://maribalmadinah.link/).
